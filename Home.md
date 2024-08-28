@@ -3,6 +3,7 @@
 - esbuild: autorefresh and hot reload
 - check if tsconfig supports alias inheritance with project referencing
 - find original article about ts project referencing
+- storybook as dev server for ui package?
 
 ### DONE
 - ~check css linked assets for webpack and vite (are they included in build simply by referencing?~
