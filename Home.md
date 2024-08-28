@@ -1,4 +1,8 @@
-Welcome to the turborepo-react-starter wiki!
-
 ### TODO
-- check css linked assets for webpack and vite (are they included in build simply by referencing?
+- esbuild: generate html file from template
+- esbuild: autorefresh and hot reload
+- check if tsconfig supports alias inheritance with project referencing
+- find original article about ts project referencing
+
+### DONE
+- ~check css linked assets for webpack and vite (are they included in build simply by referencing?~
