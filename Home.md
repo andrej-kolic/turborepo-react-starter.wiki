@@ -5,7 +5,8 @@
 - find original article about ts project referencing
 - storybook as dev server for ui package?
 - ensure equal dependency versions across packages
-- typescript: enforce 'import type'
+
 
 ### DONE
+- ~typescript: enforce 'import type'~
 - ~check css linked assets for webpack and vite (are they included in build simply by referencing?~
